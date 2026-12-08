@@ -1,5 +1,6 @@
 # Maya-Stretchy-Limb
-
+Video Demo
+https://youtu.be/L9r95cvHA_o?si=HB5gR8_I86v-fzsT
 ## Description
 This script will add the ability to add squash and stretch to a rigged ik limb and maintain volume of the mesh.
 
