@@ -11,6 +11,7 @@ This script will add the ability to add squash and stretch to a rigged ik limb a
 
 ## How to use
 -Make sure you have skinned the mesh to your skeleton beforehand to assure squash and stretch is functional
+-and make sure you have an IK Control curve in place.
 1. run the script through the python editor in Autodesk Maya. A pop up window will appear
 2. click 'create IKH' to create an IK handle
 3. click 'create measure' to add a measuring tool
